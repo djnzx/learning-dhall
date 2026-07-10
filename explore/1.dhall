@@ -22,6 +22,8 @@ let naturalNumber : Natural = 42
 -- Integers may be negative, but require an explicit sign, even if positive
 let positiveInteger : Integer = +1
 let negativeInteger : Integer = -12
+let t45 = { a = 1, b = True }
+-- let q = x45.a
 
 let pi : Double = 3.14159265359
 let `Avogadro's Number` : Double = 6.0221409e+23
